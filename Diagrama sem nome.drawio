@@ -1,0 +1,207 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="1 - Caso de Uso" id="cKRG-QJCb0etTyXvaaH3">
+    <mxGraphModel dx="823" dy="1279" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeWidth=2;fontStyle=1;verticalAlign=top;spacingTop=12;fontSize=16;" value="Sistema de Gestão de Insumos" vertex="1">
+          <mxGeometry height="540" width="500" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="title1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" value="SISTEMA DE GESTÃO DE INSUMOS — CASO DE USO" vertex="1">
+          <mxGeometry height="40" width="680" x="210" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeWidth=2;fontSize=14;" value="Consultar insumos" vertex="1">
+          <mxGeometry height="55" width="300" x="430" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeWidth=2;fontSize=14;" value="Solicitar compra" vertex="1">
+          <mxGeometry height="55" width="300" x="430" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="u3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeWidth=2;fontSize=14;" value="Controlar estoque" vertex="1">
+          <mxGeometry height="55" width="300" x="430" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="u4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeWidth=2;fontSize=14;" value="Registrar recebimento / dar baixa" vertex="1">
+          <mxGeometry height="55" width="300" x="430" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="u5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeWidth=2;fontSize=14;" value="Gerar relatórios" vertex="1">
+          <mxGeometry height="55" width="300" x="430" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="U5tf8Ix4TWTfP5LuhsoT-1" edge="1" parent="1" source="U5tf8Ix4TWTfP5LuhsoT-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="a2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;multiple=0;" value="Gestor de&#xa;compras" vertex="1">
+          <mxGeometry height="110" width="60" x="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Operador de&#xa;armazém" vertex="1">
+          <mxGeometry height="110" width="70" x="210" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Fornecedor" vertex="1">
+          <mxGeometry height="110" width="70" x="930" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="a1" style="endArrow=none;html=1;rounded=0;" target="u1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="a1" style="endArrow=none;html=1;rounded=0;" target="u2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="a1" style="endArrow=none;html=1;rounded=0;" target="u5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="a2" style="endArrow=none;html=1;rounded=0;" target="u1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="a2" style="endArrow=none;html=1;rounded=0;" target="u3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="u4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="490" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="a2" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="u2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U5tf8Ix4TWTfP5LuhsoT-3" edge="1" parent="1" source="a1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="U5tf8Ix4TWTfP5LuhsoT-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="241" y="270" as="sourcePoint" />
+            <mxPoint x="244" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="U5tf8Ix4TWTfP5LuhsoT-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;multiple=0;" value="Gestor de&#xa;compras" vertex="1">
+          <mxGeometry height="110" width="60" x="220" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2j3aAKOBlsLUwaCXoADb-1" edge="1" parent="1" source="a3" style="endArrow=none;html=1;rounded=0;" target="sys" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="302" as="sourcePoint" />
+            <mxPoint x="717" y="284" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2 - Fluxograma" id="uvWcqHUICjuRk6z0PXyM">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ft" parent="1" style="text;html=1;align=center;fontSize=22;fontStyle=1;" value="FLUXOGRAMA — PROCESSO DE INSUMOS" vertex="1">
+          <mxGeometry height="40" width="660" x="220" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeWidth=2;fontStyle=1;" value="INÍCIO" vertex="1">
+          <mxGeometry height="55" width="180" x="450" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="need" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Identificar necessidade&#xa;de insumo" vertex="1">
+          <mxGeometry height="70" width="260" x="410" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" value="Existe quantidade&#xa;suficiente em estoque?" vertex="1">
+          <mxGeometry height="120" width="260" x="410" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="use" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#d5e8d4;" value="Separar insumo e&#xa;utilizar na produção" vertex="1">
+          <mxGeometry height="75" width="250" x="90" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="buy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#fff2cc;" value="Solicitar cotação e&#xa;comprar insumo" vertex="1">
+          <mxGeometry height="75" width="250" x="740" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="receive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Receber, inspecionar e&#xa;registrar no estoque" vertex="1">
+          <mxGeometry height="75" width="250" x="740" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="end1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeWidth=2;fontStyle=1;" value="FIM" vertex="1">
+          <mxGeometry height="55" width="160" x="135" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="end2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeWidth=2;fontStyle=1;" value="FIM" vertex="1">
+          <mxGeometry height="45" width="160" x="785" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="start" style="endArrow=block;html=1;strokeWidth=2;" target="need">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="need" style="endArrow=block;html=1;strokeWidth=2;" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="decision" style="endArrow=block;html=1;strokeWidth=2;" target="use" value="SIM">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="360" />
+              <mxPoint x="215" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="decision" style="endArrow=block;html=1;strokeWidth=2;" target="buy" value="NÃO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="865" y="360" />
+              <mxPoint x="865" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="buy" style="endArrow=block;html=1;strokeWidth=2;" target="receive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="use" style="endArrow=block;html=1;strokeWidth=2;" target="end1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" edge="1" parent="1" source="receive" style="endArrow=block;html=1;strokeWidth=2;" target="end2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3 - UML de Classes" id="OdN7YLfRdqooT9uTG6qj">
+    <mxGraphModel dx="1612" dy="493" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ut" parent="1" style="text;html=1;align=center;fontSize=22;fontStyle=1;" value="UML — DIAGRAMA DE CLASSES" vertex="1">
+          <mxGeometry height="40" width="600" x="250" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="ZxYecLSgU6xQzko9MwIP-1" edge="1" parent="1" source="ins" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ins" parent="1" style="swimlane;html=1;rounded=1;startSize=170;horizontal=1;whiteSpace=wrap;strokeWidth=2;" value="&lt;b&gt;Insumo&lt;/b&gt;&lt;hr&gt;+ codigo: String&lt;br&gt;+ nome: String&lt;br&gt;+ quantidadeEstoque: int&lt;br&gt;+ custoUnitario: decimal&lt;hr&gt;+ consultarEstoque()&lt;br&gt;+ atualizarQuantidade()" vertex="1">
+          <mxGeometry height="170" width="330" x="400" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="forn" parent="1" style="swimlane;html=1;rounded=1;startSize=130;horizontal=1;whiteSpace=wrap;strokeWidth=2;" value="&lt;b&gt;Fornecedor&lt;/b&gt;&lt;hr&gt;+ id: String&lt;br&gt;+ nome: String&lt;br&gt;+ contato: String&lt;hr&gt;+ fornecerInsumo()" vertex="1">
+          <mxGeometry height="230" width="250" x="80" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="ped" parent="1" style="swimlane;html=1;rounded=1;startSize=120;horizontal=1;whiteSpace=wrap;strokeWidth=2;" value="&lt;b&gt;PedidoCompra&lt;/b&gt;&lt;hr&gt;+ numero: String&lt;br&gt;+ data: Date&lt;br&gt;+ status: String&lt;hr&gt;+ registrarPedido()&lt;br&gt;+ atualizarStatus()" vertex="1">
+          <mxGeometry height="200" width="250" x="425" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="esto" parent="1" style="swimlane;html=1;rounded=1;startSize=130;horizontal=1;whiteSpace=wrap;strokeWidth=2;" value="&lt;b&gt;Estoque&lt;/b&gt;&lt;hr&gt;+ id: String&lt;br&gt;+ quantidade: int&lt;br&gt;+ local: String&lt;hr&gt;+ darBaixa()&lt;br&gt;+ registrarEntrada()" vertex="1">
+          <mxGeometry height="210" width="250" x="770" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" edge="1" parent="1" source="ins" style="endArrow=none;startArrow=none;html=1;strokeWidth=2;" target="forn" value="1..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel2" edge="1" parent="1" source="ped" style="endArrow=none;startArrow=none;html=1;strokeWidth=2;" target="ins" value="1..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel3" edge="1" parent="1" source="ins" style="endArrow=none;startArrow=none;html=1;strokeWidth=2;" target="esto" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4 - Kanban e Sprint" id="YPPbCAkpNeMoMhqjK1vQ">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kt" parent="1" style="text;html=1;align=center;fontSize=21;fontStyle=1;" value="KANBAN E SPRINT — ORGANIZAÇÃO DO TRABALHO COM INSUMOS" vertex="1">
+          <mxGeometry height="45" width="920" x="90" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="todo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeWidth=2;align=left;verticalAlign=top;spacing=14;fontSize=16;" value="A FAZER&#xa;&#xa;• Solicitar cotações&#xa;&#xa;• Homologar fornecedores&#xa;&#xa;• Planejar compras" vertex="1">
+          <mxGeometry height="430" width="285" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="doing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeWidth=2;align=left;verticalAlign=top;spacing=14;fontSize=16;" value="EM ANDAMENTO&#xa;&#xa;• Emitir pedidos de compra&#xa;&#xa;• Negociar preços&#xa;&#xa;• Acompanhar entregas" vertex="1">
+          <mxGeometry height="430" width="285" x="405" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="done" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeWidth=2;align=left;verticalAlign=top;spacing=14;fontSize=16;" value="CONCLUÍDO&#xa;&#xa;• Receber insumos&#xa;&#xa;• Inspecionar qualidade&#xa;&#xa;• Registrar no sistema&#xa;&#xa;• Armazenar no estoque" vertex="1">
+          <mxGeometry height="430" width="285" x="740" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="sprint" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeWidth=2;align=left;verticalAlign=middle;spacing=16;fontSize=16;" value="SPRINT — CICLO DE 2 SEMANAS&#xa;&#xa;1. Planejar tarefas e prioridades&#xa;2. Executar compras e recebimentos&#xa;3. Revisar resultados e entregas&#xa;4. Melhorar o processo para o próximo ciclo" vertex="1">
+          <mxGeometry height="120" width="660" x="220" y="600" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
